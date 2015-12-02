@@ -4,7 +4,7 @@ Welcome to the program_practice wiki!
 
 安装git指南：
 
-1、由于GitHub desktop在国内网络环境下，在线安装基本都会超时。使用替代方案，直接在git官网 http://www.git-scm.com/ 下载git工具，并安装；
+1、由于GitHub desktop在国内网络环境下，在线安装基本都会超时。使用替代方案，直接在git官网 http://www.git-scm.com/ 下载git工具（建议使用迅雷等下载工具下载，否则下载速度也很慢），并安装；
 
 2、参考 https://help.github.com/articles/set-up-git/ 的第3、4步，通过git bash进行配置；
 
