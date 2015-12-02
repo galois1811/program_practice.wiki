@@ -6,10 +6,10 @@ Welcome to the program_practice wiki!
 
 1、由于GitHub desktop在国内网络环境下，在线安装基本都会超时。使用替代方案，直接在git官网 http://www.git-scm.com/ 下载git工具（建议使用迅雷等下载工具下载，否则下载速度也很慢），并安装；
 
-2、参考 https://help.github.com/articles/set-up-git/ 的第3、4步，通过git bash进行配置；
+2、打开第1步中安装的git中的git bash，参考 https://help.github.com/articles/set-up-git/ 的第3、4步，通过git bash进行配置；
 
 3、参考 https://help.github.com/articles/generating-ssh-keys/ 通过git bash生成SSH KEY；
 
 4、从tortoise官网 https://tortoisegit.org/ 下载tortoise git，并安装；
 
-5、安装完后，通过tortoise git右键的git clone下载代码到本地。
+5、安装完后，通过tortoise git右键的git clone 下载代码到本地。
