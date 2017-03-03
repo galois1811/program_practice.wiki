@@ -8,7 +8,7 @@ Welcome to the program_practice wiki!
 
 2、打开第1步中安装的git中的git bash，参考 https://help.github.com/articles/set-up-git/ 的第3、4步，通过git bash进行配置；
 
-3、参考 https://help.github.com/articles/generating-ssh-keys/ 通过git bash生成SSH KEY；
+3、参考 https://help.github.com/articles/connecting-to-github-with-ssh/ 通过git bash生成SSH KEY；
 
 4、从tortoise官网 https://tortoisegit.org/ 下载tortoise git，并安装；对于tortoise git来说，在安装过程中，ssh选择使用openssh，或者在安装完成后，在tortoise git-->settings-->network-->SSH中，设置ssh client的路径为git安装路径下的usr\bin\ssh.exe，例如：C:\Program Files\Git\usr\bin\ssh.exe)
 
