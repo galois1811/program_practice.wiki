@@ -13,3 +13,7 @@ Welcome to the program_practice wiki!
 4、从tortoise官网 https://tortoisegit.org/ 下载tortoise git，并安装；对于tortoise git来说，在安装过程中，ssh选择使用openssh，或者在安装完成后，在tortoise git-->settings-->network-->SSH中，设置ssh client的路径为git安装路径下的usr\bin\ssh.exe，例如：C:\Program Files\Git\usr\bin\ssh.exe)
 
 5、安装完后，通过tortoise git右键的git clone 下载代码到本地。
+
+6、git工作流参考： 
+http://blog.jobbole.com/76843/
+http://www.ruanyifeng.com/blog/2015/12/git-workflow.html
